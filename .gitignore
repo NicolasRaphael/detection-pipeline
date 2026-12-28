@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Testing, linting, coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local database and runtime artifacts
+*.duckdb
+*.duckdb.wal
+*.sqlite*
+*.log
+*.tmp
+out/
+reports/
+
+# Secrets and sensitive data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Local agent configuration (private - never commit)
+CLAUDE.md
+.claude/
+.gemini/
+.agents/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
